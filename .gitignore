@@ -1,0 +1,27 @@
+# env / secrets
+.env
+*.pem
+*.key
+# backend
+backend/target/
+backend/logs/
+*.class
+*.log
+# frontend
+frontend/node_modules/
+frontend/dist/
+frontend/.angular/
+# IDE / OS
+.idea/
+.vscode/
+*.iml
+.DS_Store
+Thumbs.db
+# data dumps
+*.bak
+dump/
+# read-only reference packs (placed inside workspace)
+oliveconnect-reference/
+oliveconnect-frontend/
+# local-only tests, scripts, logs and internal docs
+optional/

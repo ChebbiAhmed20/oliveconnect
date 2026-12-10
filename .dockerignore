@@ -1,0 +1,17 @@
+.git
+.gitignore
+.env
+optional/
+oliveconnect-reference/
+oliveconnect-frontend/
+backend/target/
+backend/logs/
+frontend/node_modules/
+frontend/dist/
+frontend/.angular/
+*.log
+*.bak
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
